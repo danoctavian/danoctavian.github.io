@@ -33,7 +33,7 @@ story = [
     HRFlowable(width='100%', thickness=0.6, color=colors.HexColor('#daddd3')),
     p('EXPERIENCE', 'section'),
     role('CTO &amp; Co-founder | YieldNest', 'January 2024 – Present', [
-        'Co-founded YieldNest, set its technical vision, and led protocol architecture and smart contract engineering as the protocol grew to over $100M in total value locked (TVL).',
+        'Co-founded YieldNest, set its technical vision, and led protocol architecture and engineering as the protocol grew to over $100M in total value locked (TVL).',
         'Built and led a team of four core engineers while remaining hands-on with Solidity development and production operations.',
         'Built the modular vault stack behind YieldNest’s pivot from liquid restaking to managed, risk-adjusted yield vaults, including ynETHx ($49M peak TVL) and ynBNBx ($44M peak TVL).',
         'Pioneered ynRWAx, a 12-month real-world asset vault that streamed yield on-chain and reached $9M in peak TVL.',
